@@ -1,0 +1,361 @@
+{
+    "adminConfig": {
+        "password": "admin"
+    },
+    "diferenciais": [
+        {
+            "details": {
+                "description": "Nosso playground é um espaço seguro e estimulante, com piscina de bolinhas, escorregadores, fliperamas e muito mais para garantir a diversão e o desenvolvimento motor das crianças.",
+                "dias": "Diariamente",
+                "horarios": "Durante o recreio",
+                "images": [
+                    "https://images.unsplash.com/photo-1608889476518-738c92f146a2?q=80&w=2070&auto=format&fit=crop"
+                ],
+                "professor": "Equipe de Recreação",
+                "professorGender": "Masculino",
+                "title": "Diversão e Desenvolvimento",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/gDFt25c/playground.jpg"
+            ],
+            "icon": "fas fa-gamepad",
+            "id": 1,
+            "title": "Playground Completo"
+        },
+        {
+            "details": {
+                "description": "Aulas dinâmicas e interativas que preparam os alunos para um mundo globalizado, com foco em conversação e compreensão desde cedo.",
+                "dias": "Terças e Quintas",
+                "horarios": "",
+                "images": [],
+                "professor": "Ana",
+                "professorGender": "Feminino",
+                "title": "Inglês para o Futuro",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/vQ5B1sD/ingles.jpg"
+            ],
+            "icon": "fas fa-language",
+            "id": 2,
+            "title": "Aula de Inglês"
+        },
+        {
+            "details": {
+                "description": "Desenvolvimento do raciocínio lógico e da alfabetização digital, essenciais para o século XXI.",
+                "dias": "Quartas",
+                "horarios": "",
+                "images": [],
+                "professor": "Carlos",
+                "professorGender": "Masculino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/k3d2v2M/informatica.jpg"
+            ],
+            "icon": "fas fa-laptop-code",
+            "id": 3,
+            "title": "Aula de Informática"
+        },
+        {
+            "details": {
+                "description": "Expressão corporal, disciplina e musicalidade através da dança clássica.",
+                "dias": "Segundas e Sextas",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Feminino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/F8g3z8S/ballet.jpg"
+            ],
+            "icon": "fas fa-person-dress",
+            "id": 4,
+            "title": "Aula de Ballet"
+        },
+        {
+            "details": {
+                "description": "Arte marcial que ensina respeito, disciplina e autoconfiança.",
+                "dias": "Terças e Quintas",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Masculino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/Y0p0xM0/judo.jpg"
+            ],
+            "icon": "fas fa-user-ninja",
+            "id": 5,
+            "title": "Aula de Judô"
+        },
+        {
+            "details": {
+                "description": "Contato direto com a natureza, aprendendo sobre o ciclo da vida, cultivo de alimentos e respeito aos animais.",
+                "dias": "Projetos Contínuos",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Masculino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/q0wJy1N/horta.jpg"
+            ],
+            "icon": "fas fa-seedling",
+            "id": 6,
+            "title": "Mini Fazendinha e Horta"
+        },
+        {
+            "details": {
+                "description": "Trabalho em equipe, estratégia e muita diversão em nossa quadra.",
+                "dias": "Quartas e Sextas",
+                "horarios": "17:00 - 18:00",
+                "images": [],
+                "professor": "",
+                "professorGender": "Masculino",
+                "valorExtra": "R$ 30,00"
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/2K38s2S/futebol.jpg"
+            ],
+            "icon": "fas fa-futbol",
+            "id": 7,
+            "title": "Aula de Futebol"
+        },
+        {
+            "details": {
+                "description": "Expressão cultural brasileira que une esporte, música e história.",
+                "dias": "Segundas",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Masculino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/g9sL1Gj/capoeira.jpg"
+            ],
+            "icon": "fas fa-person-running",
+            "id": 8,
+            "title": "Aula de Capoeira"
+        },
+        {
+            "details": {
+                "description": "Acompanhamento individualizado para garantir que nenhum aluno fique para trás, tirando dúvidas e fortalecendo a base do conhecimento.",
+                "dias": "Conforme a necessidade",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Feminino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/CVCm9s3/reforco.jpg"
+            ],
+            "icon": "fas fa-chalkboard-teacher",
+            "id": 9,
+            "title": "Reforço Escolar"
+        },
+        {
+            "details": {
+                "description": "Atendimento Educacional Especializado para apoiar o desenvolvimento de alunos com necessidades específicas, garantindo inclusão e igualdade.",
+                "dias": "Atendimento Individual",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Feminino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/yQ0N1Pb/aee.jpg"
+            ],
+            "icon": "fas fa-puzzle-piece",
+            "id": 10,
+            "title": "Professora de AEE"
+        },
+        {
+            "details": {
+                "description": "Ambiente confortável e climatizado para garantir o bem-estar e a concentração dos alunos em todas as estações do ano.",
+                "dias": "Sempre",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Masculino",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/sKkL1Qh/climatizada.jpg"
+            ],
+            "icon": "fas fa-snowflake",
+            "id": 11,
+            "title": "Salas Climatizadas"
+        },
+        {
+            "details": {
+                "description": "A partir de 2026, todo o nosso material didático será do Sistema de Ensino Força Máxima, preparando seu filho para grandes resultados e aprovações.",
+                "dias": "A partir de 2026",
+                "horarios": "",
+                "images": [],
+                "professor": "",
+                "professorGender": "Masculino",
+                "title": "Parceria com Sistema Força Máxima",
+                "valorExtra": ""
+            },
+            "hoverGallery": [
+                "https://i.ibb.co/Y0W0xsc/material.jpg"
+            ],
+            "icon": "fas fa-book-open-reader",
+            "id": 12,
+            "title": "Novo Material Didático"
+        }
+    ],
+    "siteContent": {
+        "aboutImage": "https://i.ibb.co/dw5Yry4H/upscalemedia-transformed.jpg",
+        "aboutText": "No Instituto de Educação João Teixeira - O Sapinho Feliz, acreditamos que cada criança é um universo de possibilidades.\n\nHá anos, nos dedicamos a criar um ambiente seguro, acolhedor e estimulante, onde o aprendizado vai além da sala de aula. Nossa missão é plantar as sementes do conhecimento e dos valores humanos, regando os sonhos de cada aluno para que floresçam em um futuro brilhante. Com uma equipe apaixonada e uma estrutura completa, somos mais que uma escola: somos uma família que cresce junto.",
+        "aboutTitle": "Sobre Nós: Uma Jornada de Cuidado e Conhecimento",
+        "address": "Rua Ajuru, 110 - Vila Iguaçuana, Nova Iguaçu",
+        "ctaFloat": {
+            "iconUrl": "https://images.icon-icons.com/2592/PNG/512/whatsapp_logo_icon_154480.png",
+            "message": "Olá! Gostaria de saber mais sobre a escola.",
+            "text": "",
+            "type": "whatsapp",
+            "url": "",
+            "whatsapp": "21993103365"
+        },
+        "ctaHeader": {
+            "message": "Olá! Gostaria de saber mais sobre as matrículas.",
+            "text": "Matrículas Abertas",
+            "type": "whatsapp",
+            "url": "",
+            "whatsapp": "21993103365"
+        },
+        "ctaHero": {
+            "message": "Olá! Gostaria de agendar uma visita.",
+            "text": "Agende uma visita",
+            "type": "whatsapp",
+            "url": "",
+            "whatsapp": "21993103365"
+        },
+        "facebook": "https://www.facebook.com/colegiosapinhofeliz",
+        "faq": [
+            {
+                "id": 1,
+                "pergunta": "Qual é a faixa etária atendida?",
+                "resposta": "Atendemos crianças do Maternal (a partir de 2 anos) até o 9º ano do Ensino Fundamental."
+            },
+            {
+                "id": 2,
+                "pergunta": "O que está incluído na mensalidade?",
+                "resposta": "A mensalidade inclui todas as atividades extracurriculares (judô, ballet, inglês, informática, capoeira), material didático básico, uso de todas as instalações e seguro escolar."
+            },
+            {
+                "id": 3,
+                "pergunta": "Como funcionam as refeições no horário integral?",
+                "resposta": "No horário integral, oferecemos café da manhã, almoço, lanches da manhã e tarde. Todas as refeições são balanceadas e preparadas com acompanhamento nutricional."
+            },
+            {
+                "id": 4,
+                "pergunta": "Vocês oferecem transporte escolar?",
+                "resposta": "Trabalhamos com parceiros de confiança que oferecem transporte escolar. Entre em contato para mais informações sobre as rotas disponíveis."
+            },
+            {
+                "id": 5,
+                "pergunta": "Como posso agendar uma visita?",
+                "resposta": "Você pode agendar uma visita através do WhatsApp ou preenchendo o formulário de contato. Teremos prazer em mostrar nossa estrutura!"
+            }
+        ],
+        "footerDescription": "O futuro começa aqui! Educação de qualidade com foco no desenvolvimento completo do aluno.",
+        "galeria": {
+            "descricao": "Veja nossos espaços, eventos e o dia a dia dos nossos alunos através das fotos.",
+            "displayMode": "grid",
+            "googlePhotosUrl": "https://photos.app.goo.gl/vszVBhgYpyxN5e9a8",
+            "subtitle": "Conheça nossa estrutura e momentos especiais",
+            "thumbnails": [],
+            "title": "Fotos, Espaços e Eventos"
+        },
+        "heroImage": "https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=2072&auto=format&fit=crop",
+        "heroSubtitle": "Do Maternal ao 9º Ano, um caminho de aprendizado, cuidado e desenvolvimento completo.",
+        "heroTitle": "Educação que transforma o futuro.",
+        "historia": {
+            "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2022&auto=format&fit=crop",
+            "text": "Fundado há mais de uma década, o Instituto de Educação João Teixeira nasceu do sonho de transformar vidas através da educação. O que começou como uma pequena escola de bairro cresceu e se tornou referência em ensino de qualidade, mantendo sempre o carinho e a atenção individual que nos tornaram conhecidos como 'O Sapinho Feliz'.",
+            "title": "Nossa História"
+        },
+        "horarios": {
+            "subtitle": "Oferecemos flexibilidade para atender às necessidades de cada família",
+            "title": "Horários e Turnos",
+            "turnos": [
+                {
+                    "descricao": "Período ideal para crianças com atividades à tarde",
+                    "horario": "7h30 às 12h",
+                    "id": 1,
+                    "nome": "Horário Parcial - Manhã",
+                    "turmas": "Maternal ao 9º Ano"
+                },
+                {
+                    "descricao": "Perfeito para rotinas matinais em família",
+                    "horario": "13h às 17h30",
+                    "id": 2,
+                    "nome": "Horário Parcial - Tarde",
+                    "turmas": "Maternal ao 5º Ano"
+                },
+                {
+                    "descricao": "Inclui todas as refeições, atividades extras e acompanhamento completo",
+                    "horario": "7h às 18h",
+                    "id": 3,
+                    "nome": "Horário Integral",
+                    "turmas": "Maternal ao 5º Ano"
+                }
+            ]
+        },
+        "instagram": "https://www.instagram.com/iejoaoteixeira/",
+        "localizacao": {
+            "endereco": "Rua Ajuru, 110 - Vila Iguaçuana, Nova Iguaçu - RJ",
+            "mapaEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.092146481127!2d-43.45366039999999!3d-22.6876134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x99693a482d8281%3A0x18ca7d64af830409!2sIE.%20Jo%C3%A3o%20Teixeira%20-%20O%20Sapinho%20Feliz!5e0!3m2!1spt-BR!2sbr!4v1759723070976!5m2!1spt-BR!2sbr",
+            "title": "Como nos encontrar?",
+            "transporteWhatsappMessage": "Olá, {nome}! Descobri seu contato através do site do Instituto João Teixeira - O Sapinho Feliz e gostaria de saber mais sobre o serviço de transporte escolar que você oferece.",
+            "transportes": [
+                {
+                    "id": 1,
+                    "nome": "Transporte Escolar João",
+                    "observacao": "Atende Vila Iguaçuana e adjacências",
+                    "whatsapp": "21987654321"
+                },
+                {
+                    "id": 2,
+                    "nome": "Transporte Escolar Maria",
+                    "observacao": "Atende Centro e bairros próximos",
+                    "whatsapp": "21976543210"
+                }
+            ]
+        },
+        "nivelsEnsino": [
+            {
+                "image": "https://nosmulheresdaperiferia.com.br/wp-content/uploads/2022/10/Criancas-na-Creche-Vila-dos-Papeleiros-creche-municipal..jpg-1024x682.webp",
+                "subtitle": "(Maternal ao Pré-Escolar)",
+                "title": "Educação Infantil"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=2072&auto=format&fit=crop",
+                "subtitle": "(1º ao 5º Ano)",
+                "title": "Ensino Fundamental I"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=2070&auto=format&fit=crop",
+                "subtitle": "(6º ao 9º Ano)",
+                "title": "Ensino Fundamental II"
+            }
+        ],
+        "popup": {
+            "emoji": "🎉",
+            "enabled": false,
+            "text": "Agora somos parceiros do sistema de ensino <strong>Força Máxima</strong>!",
+            "title": "Grande Novidade para 2026:"
+        },
+        "whatsapp": "21993103365"
+    }
+}
